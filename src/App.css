@@ -1,0 +1,41 @@
+/* Page background */
+.page {
+  background: #f7f8fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* Editor wrapper */
+.editor-container {
+  background: #ffffff;
+  width: 70ch;
+  min-height: 70vh;
+  padding: 48px 60px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+/* Editor text */
+.editor {
+  outline: none;
+  font-family: "Literata", serif;
+  font-size: 1.18rem;
+  color: #1a1a1a;
+  line-height: 1.65;
+}
+
+/* Placeholder style */
+.editor:empty:before {
+  content: "Start writing here…";
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+/* Focus ring */
+.editor-container:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
